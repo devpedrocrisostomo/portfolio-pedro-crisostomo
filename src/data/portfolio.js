@@ -1,9 +1,9 @@
 export const contact = {
   email: 'devpedrocrisostomo@gmail.com',
   emailHref: 'mailto:devpedrocrisostomo@gmail.com',
-  whatsApp: '5585996744691',
+  whatsApp: '5585991376560',
   whatsAppHref:
-    'https://wa.me/5585996744691?text=Ol%C3%A1%2C%20Pedro.%20Vi%20seu%20curr%C3%ADculo%20digital%20e%20gostaria%20de%20conversar.',
+    'https://wa.me/5585991376560?text=Ol%C3%A1%2C%20Pedro.%20Vi%20seu%20curr%C3%ADculo%20digital%20e%20gostaria%20de%20conversar.',
   linkedIn: 'https://www.linkedin.com/in/pedro-cris%C3%B3stomo-190191326',
   gitHub: 'https://github.com/devpedrocrisostomo',
 };
