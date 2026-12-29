@@ -2,6 +2,8 @@ import { projects } from '../data/portfolio.js';
 import SectionTitle from './SectionTitle.jsx';
 
 function ProjectCard({ project, index }) {
+  const isExternal = project.href.startsWith('http');
+
   return (
     <article className="surface-card group flex min-h-[300px] flex-col rounded-[var(--radius-card)] p-5 transition hover:-translate-y-1 hover:border-[color:var(--color-accent)] hover:shadow-xl">
       <div className="mb-5 border-b border-[color:var(--color-rule)] pb-4">
@@ -26,9 +28,11 @@ function ProjectCard({ project, index }) {
 
       <a
         href={project.href}
+        target={isExternal ? '_blank' : undefined}
+        rel={isExternal ? 'noopener noreferrer' : undefined}
         className="mt-7 inline-flex w-fit items-center gap-2 whitespace-nowrap text-sm font-bold text-[color:var(--color-accent)] transition hover:text-[color:var(--color-accent-2)]"
       >
-        Conversar sobre o projeto <span aria-hidden="true">→</span>
+        {isExternal ? 'Ver código no GitHub' : 'Conversar sobre o projeto'} <span aria-hidden="true">→</span>
       </a>
     </article>
   );
