@@ -1,9 +1,9 @@
 export const contact = {
   email: 'devpedrocrisostomo@gmail.com',
   emailHref: 'mailto:devpedrocrisostomo@gmail.com',
-  whatsApp: '5585996744691',
+  whatsApp: '5585991376560',
   whatsAppHref:
-    'https://wa.me/5585996744691?text=Ol%C3%A1%2C%20Pedro.%20Vi%20seu%20curr%C3%ADculo%20digital%20e%20gostaria%20de%20conversar.',
+    'https://wa.me/5585991376560?text=Ol%C3%A1%2C%20Pedro.%20Vi%20seu%20curr%C3%ADculo%20digital%20e%20gostaria%20de%20conversar.',
   linkedIn: 'https://www.linkedin.com/in/pedro-cris%C3%B3stomo-190191326',
   gitHub: 'https://github.com/devpedrocrisostomo',
 };
@@ -108,7 +108,7 @@ export const projects = [
     description:
       'Portal patrimonial em Streamlit com login demo, indicadores financeiros, relatórios e alertas de relacionamento.',
     technologies: ['Python', 'Streamlit', 'Pandas', 'Relatórios'],
-    href: '#contato',
+    href: 'https://github.com/devpedrocrisostomo/rad-finance',
     accent: 'from-emerald-300 to-cyan-500',
   },
   {
@@ -116,7 +116,7 @@ export const projects = [
     description:
       'Site institucional com hero visual, carousel responsivo, tratamento de imagens e layout comercial moderno.',
     technologies: ['Next.js', 'React', 'CSS', 'UX'],
-    href: '#contato',
+    href: 'https://github.com/devpedrocrisostomo/lpplother',
     accent: 'from-sky-400 to-indigo-500',
   },
   {
@@ -132,23 +132,23 @@ export const projects = [
     description:
       'Sistema de atendimento para organizar chamados, clientes, status, suporte técnico e fluxos internos com visão operacional clara.',
     technologies: ['Java 21', 'Jakarta EE', 'PostgreSQL', 'Suporte'],
-    href: '#contato',
+    href: 'https://github.com/devpedrocrisostomo/helpdesk-pro',
     accent: 'from-cyan-400 to-blue-500',
   },
   {
     title: 'SocialFlow',
     description:
-      'Plataforma para automações de conteúdo, gestão de rotinas digitais, Webhooks e integrações entre ferramentas.',
-    technologies: ['React', 'TypeScript', 'N8N', 'Webhooks'],
-    href: '#contato',
+      'Sistema de gestão para assistência social, com famílias, atendimentos, visitas, encaminhamentos e relatórios em PDF.',
+    technologies: ['React', 'Node.js', 'PostgreSQL', 'Prisma'],
+    href: 'https://github.com/devpedrocrisostomo/socialflow',
     accent: 'from-violet-400 to-cyan-400',
   },
   {
     title: 'JurisFlow',
     description:
-      'Solução para fluxos jurídicos, organização de processos, cadastros, integrações e automações de comunicação.',
+      'Sistema para escritórios de advocacia, com processos, clientes, prazos, audiências, financeiro e CRM.',
     technologies: ['Node.js', 'PostgreSQL', 'Prisma', 'REST APIs'],
-    href: '#contato',
+    href: 'https://github.com/devpedrocrisostomo/jurisflow',
     accent: 'from-blue-400 to-emerald-300',
   },
   {
@@ -156,7 +156,7 @@ export const projects = [
     description:
       'Ferramenta para geração e renderização de vídeos dinâmicos com templates, automações e interface web.',
     technologies: ['Next.js', 'Remotion', 'IA', 'SaaS'],
-    href: '#contato',
+    href: 'https://github.com/devpedrocrisostomo/motion-video-renderer-MVP',
     accent: 'from-fuchsia-400 to-sky-400',
   },
 ];
